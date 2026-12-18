@@ -1,6 +1,6 @@
 # Guelph Buildings Layer
 
-Turns the City of Guelph [Buildings](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/10)
+Turns the City of Guelph [Buildings](https://explore.guelph.ca/datasets/07d5189001a3410ca457247863ba4e67_10)
 layer (~38,900 building outlines) into map-tile layers that OpenStreetMap
 mappers can add to the **JOSM** and **iD** editors as a reference overlay.
 
